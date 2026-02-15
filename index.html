@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licentra365 | Premium Microsoft 365 Licenses</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fab fa-microsoft"></i>
+                <span>DigitalKeys<span>365</span></span>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars" id="menuIcon"></i>
+            </div>
+            <nav class="nav" id="mainNav">
+                <a href="#home" onclick="closeMobileMenu()">Home</a>
+                <a href="#products" onclick="closeMobileMenu()">Products</a>
+                <a href="#features" onclick="closeMobileMenu()">Features</a>
+                <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="premium-btn" id="premiumBtn" onclick="openPremiumModal()">
+                    <i class="fas fa-crown"></i>
+                    <span id="premiumStatus">Premium Login</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay" onclick="closeMobileMenu()"></div>
+
+        <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                Only Premium Platform
+            </div>
+            <h1>Get <span class="highlight">Microsoft 365</span><br>At Exclusive Prices</h1>
+            <p>Unlock premium Microsoft 365 licenses at unbeatable prices. Special discounts for bulk purchases. Verified premium customers only.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">View Products</a>
+                <a href="#features" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50%</span>
+                    <span class="stat-label">Average Savings</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <p>Premium Microsoft 365 licenses at exclusive prices for verified customers</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose DigitalKeys365?</h2>
+                <p>Experience premium service with every purchase</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Authentic</h3>
+                    <p>Genuine Microsoft 365 licenses with official product keys</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Delivery</h3>
+                    <p>Receive your product key immediately via email</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated support team available round the clock</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Best Prices</h3>
+                    <p>Exclusive discounts for premium customers</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <h3>Renewal Support</h3>
+                    <p>Easy renewal options for continued service</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Secure Transaction</h3>
+                    <p>Safe and encrypted payment processing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Simple steps to get your Microsoft 365 license</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Login as Premium</h3>
+                    <p>Verify your premium customer status</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Choose Product</h3>
+                    <p>Select your desired Microsoft 365 plan</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Complete Payment</h3>
+                    <p>Secure checkout with instant delivery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions? Our team is here to help you with any inquiries about our products or services.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>infodigitalkeys365@gmail.com</span>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Karnataka, Bengaluru, India</span>
+                        </div>
+                    </div>
+                </div>
+<form class="contact-form" onsubmit="submitContact(event)">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fab fa-microsoft"></i>
+                    <span>DigitalKeys<span>365</span></span>
+                </div>
+                <p>&copy; 2021 DigitalKeys365. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Premium Login Modal -->
+    <div class="modal" id="premiumModal">
+        <div class="modal-content">
+            <span class="close" onclick="closePremiumModal()">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-crown"></i>
+                <h2>Premium Access</h2>
+            </div>
+            
+            <!-- Login Form -->
+            <div id="loginForm">
+                <p>Enter your premium customer credentials to access exclusive pricing.</p>
+                <input type="text" id="customerEmail" placeholder="Email Address" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button class="btn btn-primary" onclick="loginPremium()">Login</button>
+                <div class="premium-purchase-link">
+                    <p>Don't have premium? <a href="#" onclick="openPaymentModal()">Get Premium for ₹999/year</a></p>
+                </div>
+            </div>
+            
+            <!-- Logged In Content -->
+            <div id="loggedInContent" style="display: none;">
+                <div class="success-message">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Welcome, <span id="userName">Premium Customer</span>!</h3>
+                    <p>You now have access to exclusive pricing.</p>
+                    <div class="membership-info">
+                        <p><strong>Member ID:</strong> <span id="userMemberId"></span></p>
+                        <p><strong>Valid Until:</strong> <span id="userExpiryDate"></span></p>
+                    </div>
+                </div>
+                <div class="premium-actions">
+                    <button class="btn btn-primary" onclick="renewMembership()">Renew Membership</button>
+                    <button class="btn btn-secondary" onclick="logoutPremium()">Logout</button>
+                </div>
+            </div>
+            
+            <!-- Expired Membership Content -->
+            <div id="expiredContent" style="display: none;">
+                <div class="warning-message">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Membership Expired</h3>
+                    <p>Your premium membership has expired. Please renew to continue enjoying exclusive pricing.</p>
+                </div>
+                <button class="btn btn-primary" onclick="renewMembership()">Renew Now - ₹999</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal for Premium -->
+    <div class="modal" id="paymentModal">
+        <div class="modal-content payment-modal-content">
+            <span class="close" onclick="closePaymentModal()">&times;</span>
+            <div class="modal-header">
+                <i class="fas fa-crown"></i>
+                <h2>Get Premium Membership</h2>
+            </div>
+            
+            <!-- Registration Form -->
+            <div id="registrationForm">
+                <div class="premium-benefits">
+                    <h3><i class="fas fa-star"></i> Premium Benefits</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Access to exclusive Microsoft 365 licenses</li>
+                        <li><i class="fas fa-check"></i> Up to 67% discount on all products</li>
+                        <li><i class="fas fa-check"></i> Priority 24/7 support</li>
+                        <li><i class="fas fa-check"></i> Bulk purchase discounts</li>
+                        <li><i class="fas fa-check"></i> Early access to new products</li>
+                        <li><i class="fas fa-check"></i> Instant delivery</li>
+                    </ul>
+                </div>
+                <div class="premium-price">
+                    <span class="price-label">Annual Membership</span>
+                    <span class="price-amount">₹999<span>/year</span></span>
+                </div>
+                <form onsubmit="showPaymentOptions(event)">
+                    <input type="text" id="regName" placeholder="Full Name" required>
+                    <input type="email" id="regEmail" placeholder="Email Address" required>
+                    <input type="tel" id="regPhone" placeholder="Phone Number" required>
+                    <input type="password" id="regPassword" placeholder="Create Password" required>
+                    <button type="submit" class="btn btn-primary btn-block">Continue to Payment</button>
+                </form>
+            </div>
+            
+            <!-- Payment Options -->
+            <div id="paymentOptions" style="display: none;">
+                <h3>Select Payment Method</h3>
+                <div class="payment-methods">
+                    <div class="payment-method" onclick="selectPaymentMethod('upi')">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>UPI</span>
+                    </div>
+                    <div class="payment-method" onclick="selectPaymentMethod('bankTransfer')">
+                        <i class="fas fa-university"></i>
+                        <span>Bank Transfer</span>
+                    </div>
+                    <div class="payment-method" onclick="selectPaymentMethod('card')">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Card Payment</span>
+                    </div>
+                </div>
+                
+                <!-- UPI Payment Details -->
+                <div id="upiDetails" class="payment-details" style="display: none;">
+                    <h4><i class="fas fa-mobile-alt"></i> UPI Payment</h4>
+                    <div class="qr-code-container">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=licentra365@upi" alt="UPI QR Code">
+                    </div>
+                    <p><strong>UPI ID:</strong> <span class="copy-text" onclick="copyToClipboard('licentra365@upi')">licentra365@upi <i class="fas fa-copy"></i></span></p>
+                    <p class="payment-note">Scan QR code or enter UPI ID in your UPI app</p>
+                    <div class="transaction-input">
+                        <input type="text" id="upiTransactionId" placeholder="Enter UPI Transaction ID">
+                        <button class="btn btn-primary" onclick="verifyPayment('upi')">Verify Payment</button>
+                    </div>
+                </div>
+                
+                <!-- Bank Transfer Details -->
+                <div id="bankDetails" class="payment-details" style="display: none;">
+                    <h4><i class="fas fa-university"></i> Bank Transfer</h4>
+                    <div class="bank-info">
+                        <p><strong>Bank Name:</strong> State Bank of India</p>
+                        <p><strong>Account Number:</strong> <span class="copy-text" onclick="copyToClipboard('1234567890')">1234567890 <i class="fas fa-copy"></i></span></p>
+                        <p><strong>IFSC Code:</strong> <span class="copy-text" onclick="copyToClipboard('SBIN0001234')">SBIN0001234 <i class="fas fa-copy"></i></span></p>
+                        <p><strong>Account Holder:</strong> Licentra365 Pvt Ltd</p>
+                    </div>
+                    <p class="payment-note">Transfer ₹999 and enter transaction ID below</p>
+                    <div class="transaction-input">
+                        <input type="text" id="bankTransactionId" placeholder="Enter Bank Transaction/UTR Number">
+                        <button class="btn btn-primary" onclick="verifyPayment('bankTransfer')">Verify Payment</button>
+                    </div>
+                </div>
+                
+                <!-- Card Payment Details -->
+                <div id="cardDetails" class="payment-details" style="display: none;">
+                    <h4><i class="fas fa-credit-card"></i> Card Payment</h4>
+                    <div class="card-simulated">
+                        <p><i class="fas fa-lock"></i> This is a simulated payment</p>
+                        <p class="payment-note">In production, this would integrate with Razorpay/Stripe</p>
+                    </div>
+                    <button class="btn btn-primary btn-block" onclick="simulateCardPayment()">Pay ₹999 (Simulated)</button>
+                </div>
+                
+                <button class="btn btn-secondary btn-back" onclick="backToRegistration()">← Back</button>
+            </div>
+            
+            <!-- Payment Success -->
+            <div id="paymentSuccess" style="display: none;">
+                <div class="success-animation">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Payment Successful!</h3>
+                <p>Congratulations! You are now a premium member.</p>
+                <div class="success-details">
+                    <p><strong>Member ID:</strong> <span id="newMemberId"></span></p>
+                    <p><strong>Valid Until:</strong> <span id="newExpiryDate"></span></p>
+                    <p><strong>Transaction ID:</strong> <span id="newTransactionId"></span></p>
+                </div>
+                <p class="success-note">Please save your Member ID for future logins.</p>
+                <button class="btn btn-primary" onclick="loginWithNewAccount()">Login Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content cart-modal">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+            <div id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">₹0</span>
+                </div>
+                <button class="btn btn-primary" onclick="checkout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
